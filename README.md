@@ -1,46 +1,107 @@
-# Hi, I'm s1mp21 👋
+<!-- Professional profile README -->
 
-**Web Developer** building practical, accessible, and responsive experiences on the web.
+<div align="center">
 
-I turn ideas into polished digital products, combining clean implementation with a strong focus on usability and real-world delivery.
+# s1mp21
 
-## 🚀 Current Focus
+### Web Developer | Problem Solver | Continuous Learner
 
-- Building responsive web interfaces
-- Improving UI quality and accessibility
-- Creating useful projects for real users
-- Continuously developing my software engineering fundamentals
+[![GitHub followers](https://img.shields.io/github/followers/s1mp21?style=for-the-badge&logo=github&color=58A6FF&labelColor=0D1117)](https://github.com/s1mp21)
+[![Profile views](https://komarev.com/ghpvc/?username=s1mp21&style=for-the-badge&color=58A6FF&label=PROFILE+VIEWS)](https://github.com/s1mp21)
 
-## 🛠️ Tech & Tools
+I build responsive and useful web experiences, with a strong focus on clean code, usability, and continuous improvement.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode&theme=dark" />
-</p>
+</div>
 
-## 📌 Featured Projects
+## About Me
 
-| Project | Description | Preview |
-|---|---|---|
-| [Hortifruiti](https://github.com/s1mp21/hortifruiti) | Web project focused on a fresh produce / grocery experience. | [Live website](https://Hortifruiti.D'Roça.github.io/hortifruiti/) |
-| [Radio](https://github.com/s1mp21/radio) | A focused web experience for listening and exploring audio content. | [Repository](https://github.com/s1mp21/radio) |
-| [Courses](https://github.com/s1mp21/s1mp21.cursos.io) | Web platform project for presenting educational content. | [Repository](https://github.com/s1mp21/s1mp21.cursos.io) |
-| [Portfolio](https://github.com/s1mp21/s1mp21.portofolio2.io) | A personal portfolio project showcasing design and web development. | [Repository](https://github.com/s1mp21/s1mp21.portofolio2.io) |
-| [D-Rocas](https://github.com/s1mp21/D-Rocas.io.) | Web project with an online publishing and showcase structure. | [Repository](https://github.com/s1mp21/D-Rocas.io.) |
+- `Web development` with practical, real-world project experience
+- `Responsive interfaces` designed for desktop and mobile devices
+- `Problem solving` through implementation, testing, and iteration
+- `Version control` and collaboration using Git and GitHub
+- `Next goal`: strengthen modern JavaScript, React, and backend development
 
-## 📊 GitHub Activity
+## Technology Stack
+
+### Core
 
 <p>
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=s1mp21&show_icons=true&theme=transparent&hide_border=true&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=s1mp21&layout=compact&theme=transparent&hide_border=true&title_color=58A6FF&text_color=C9D1D9" />
+  <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
 </p>
 
-## 🔒 Private Work
+### Tools & Workflow
 
-My GitHub also includes private projects and ongoing work. These repositories cover active development and are shared selectively with collaborators and employers.
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
+</p>
 
-## 🤝 Let's Connect
+### Currently Learning
 
-I am open to internships, junior roles, collaborations, and projects where I can contribute, learn, and deliver quality results.
+<p>
+  <img src="https://skillicons.dev/icons?i=react,typescript,nodejs,python,mysql,docker&theme=dark" />
+</p>
 
-- GitHub: [@s1mp21](https://github.com/s1mp21)
-- Portfolio: [View projects](https://github.com/s1mp21?tab=repositories)
+> The technologies above represent the stack I am actively developing, so my public projects and technical growth stay clearly connected.
+
+## Featured Projects
+
+<table>
+  <tr>
+    <th align="left">Project</th>
+    <th align="left">Overview</th>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/s1mp21/hortifruiti"><strong>Hortifruiti</strong></a></td>
+    <td>Responsive grocery and fresh-produce web experience.</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/s1mp21/radio"><strong>Radio</strong></a></td>
+    <td>Web interface focused on audio content and user experience.</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/s1mp21/s1mp21.cursos.io"><strong>Courses</strong></a></td>
+    <td>Educational platform interface for organizing and presenting courses.</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/s1mp21/s1mp21.portofolio2.io"><strong>Portfolio</strong></a></td>
+    <td>Personal project portfolio designed to present work professionally.</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/s1mp21/D-Rocas.io."><strong>D-Rocas</strong></a></td>
+    <td>Web project built around publishing, presentation, and navigation.</td>
+  </tr>
+</table>
+
+## Private & In-Progress Work
+
+My private work includes the **Zyzrn.io** project and other projects under active development. Private repositories are used to protect unfinished work, sensitive configuration, and ongoing collaboration while maintaining a reliable public portfolio.
+
+## GitHub Analytics
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=s1mp21&show_icons=true&include_all_commits=true&count_private=true&theme=transparent&hide_border=true&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=s1mp21&layout=compact&langs_count=8&theme=transparent&hide_border=true&title_color=58A6FF&text_color=C9D1D9" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=s1mp21&theme=transparent&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" />
+</p>
+
+## Professional Goals
+
+- Build complete applications with clear, maintainable architecture
+- Publish consistent, production-quality projects
+- Contribute to open-source repositories
+- Deepen my knowledge of frontend, backend, databases, testing, and deployment
+- Grow toward internships and junior software developer opportunities
+
+## Contact
+
+- [Explore my repositories](https://github.com/s1mp21?tab=repositories)
+- [Open an issue to discuss collaboration](https://github.com/s1mp21/s1mp21/issues)
+
+<div align="center">
+
+**Open to internships, junior roles, and meaningful collaboration.**
+
+</div>
