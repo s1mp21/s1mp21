@@ -1,128 +1,72 @@
-<!--
-  Professional GitHub profile README
--->
+# Hi, I'm s1mp21 👋
 
-<div align="center">
+**Web Developer** building practical, accessible, and responsive experiences on the web.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0D1117,100:1F6FEB&text=s1mp21&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=DESENVOLVEDOR%20WEB%20%7C%20FRONT-END&descAlignY=58&descSize=18" />
+I turn ideas into polished digital products, combining clean implementation with a strong focus on usability and real-world delivery.
 
-[![GitHub followers](https://img.shields.io/github/followers/s1mp21?style=for-the-badge&logo=github&color=1F6FEB&labelColor=0D1117)](https://github.com/s1mp21)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Ver%20projetos-1F6FEB?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117)](https://github.com/s1mp21?tab=repositories)
-[![Profile views](https://komarev.com/ghpvc/?username=s1mp21&style=for-the-badge&color=1F6FEB&label=VISITAS)](https://github.com/s1mp21)
+## 🚀 Current Focus
 
-</div>
+- Building responsive web interfaces
+- Improving UI quality and accessibility
+- Creating useful projects for real users
+- Continuously developing my software engineering fundamentals
 
-## 👋 Sobre mim
+## 🛠️ Tech & Tools
 
-Desenvolvedor web em início de carreira, construindo interfaces responsivas e experiências práticas para a web.
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
+</p>
 
-- 🎯 Foco em **desenvolvimento front-end**
-- 🧩 Interesse em código organizado, usabilidade e soluções reais
-- 📚 Aprendizado contínuo por meio de projetos
-- 🚀 Buscando oportunidades de estágio ou desenvolvedor júnior
+### Tools & Workflow
 
-## 🛠️ Tecnologias
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
+</p>
 
-<div align="center">
+### Currently Learning
 
-### Core
+<p>
+  <img src="https://skillicons.dev/icons?i=react,typescript,nodejs,python,mysql,docker&theme=dark" />
+</p>
 
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
+> The technologies above represent the stack I am actively developing, so my public projects and technical growth stay clearly connected.
 
-### Frameworks & ferramentas
+## 📌 Featured Projects
 
-<img src="https://skillicons.dev/icons?i=tailwind,git,github,vscode&theme=dark" />
+| Project | Overview |
+|---|---|
+| [Hortifruiti](https://github.com/s1mp21/hortifruiti) | Responsive grocery and fresh-produce web experience. |
+| [Radio](https://github.com/s1mp21/radio) | Web interface focused on audio content and user experience. |
+| [Courses](https://github.com/s1mp21/s1mp21.cursos.io) | Educational platform interface for organizing and presenting courses. |
+| [Portfolio](https://github.com/s1mp21/s1mp21.portofolio2.io) | Personal project portfolio designed to present work professionally. |
+| [D-Rocas](https://github.com/s1mp21/D-Rocas.io.) | Web project built around publishing, presentation, and navigation. |
 
-</div>
+## 🔒 Private & In-Progress Work
 
-## 🚀 Projetos em destaque
+My private work includes the **Zyzrn.io** project and other projects under active development. Private repositories are used to protect unfinished work, sensitive configuration, and ongoing collaboration while maintaining a reliable public portfolio.
 
-<table>
-<tr>
-<td width="50%">
+## 📊 GitHub Analytics
 
-### 🌿 [Hortifruti D'Roça](https://github.com/s1mp21/hortifruiti)
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=s1mp21&show_icons=true&include_all_commits=true&count_private=true&theme=transparent&hide_border=true&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=s1mp21&layout=compact&langs_count=8&theme=transparent&hide_border=true&title_color=58A6FF&text_color=C9D1D9" />
+</p>
 
-Catálogo de produtos com filtros, carrinho salvo no navegador e pedidos enviados pelo WhatsApp.
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=s1mp21&theme=transparent&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" />
+</p>
 
-`HTML` `CSS` `JavaScript` `Tailwind` `JSON`
+## 🎯 Professional Goals
 
-[Ver projeto](https://github.com/s1mp21/hortifruiti)
+- Build complete applications with clear, maintainable architecture
+- Publish consistent, production-quality projects
+- Contribute to open-source repositories
+- Deepen my knowledge of frontend, backend, databases, testing, and deployment
+- Grow toward internships and junior software developer opportunities
 
-</td>
-<td width="50%">
+## 🤝 Contact
 
-### 📻 [Radio](https://github.com/s1mp21/radio)
+- [Explore my repositories](https://github.com/s1mp21?tab=repositories)
+- [Open an issue to discuss collaboration](https://github.com/s1mp21/s1mp21/issues)
 
-Projeto web voltado para conteúdo de áudio e experiência de navegação.
-
-`HTML` `CSS` `JavaScript`
-
-[Ver projeto](https://github.com/s1mp21/radio)
-
-</td>
-</tr>
-<tr>
-<td>
-
-### 📚 [Cursos](https://github.com/s1mp21/s1mp21.cursos.io)
-
-Projeto web para apresentar e organizar conteúdo educacional.
-
-`HTML` `CSS` `JavaScript`
-
-[Ver projeto](https://github.com/s1mp21/s1mp21.cursos.io)
-
-</td>
-<td>
-
-### ✨ [Portfólio](https://github.com/s1mp21/s1mp21.portofolio2.io)
-
-Página profissional para apresentar serviços, processos e formas de contato.
-
-`HTML` `CSS` `JavaScript`
-
-[Ver projeto](https://github.com/s1mp21/s1mp21.portofolio2.io)
-
-</td>
-</tr>
-<tr>
-<td colspan="2">
-
-### 🌱 [D-Rocas](https://github.com/s1mp21/D-Rocas.io.)
-
-Projeto web de apresentação e publicação de conteúdo.
-
-`HTML` `CSS` `JavaScript`
-
-[Ver projeto](https://github.com/s1mp21/D-Rocas.io.)
-
-</td>
-</tr>
-</table>
-
-## 📊 GitHub
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=s1mp21&show_icons=true&theme=transparent&hide_border=true&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=s1mp21&layout=compact&langs_count=8&theme=transparent&hide_border=true&title_color=58A6FF&text_color=C9D1D9" />
-
-</div>
-
-## 🎯 Objetivo profissional
-
-Busco uma oportunidade em que eu possa colaborar com uma equipe, construir produtos reais e evoluir com feedback técnico.
-
-## 📫 Contato
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-s1mp21-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/s1mp21)
-[![Repositórios](https://img.shields.io/badge/Repositórios-Ver%20todos-1F6FEB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/s1mp21?tab=repositories)
-
-**Aberto a estágio, vagas júnior e colaborações.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:0D1117,100:1F6FEB" />
-
-</div>
+<p align="center"><strong>Open to internships, junior roles, and meaningful collaboration.</strong></p>
