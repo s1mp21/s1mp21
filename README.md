@@ -1,65 +1,128 @@
+<!--
+  Professional GitHub profile README
+-->
+
 <div align="center">
 
-# s1mp21
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0D1117,100:1F6FEB&text=s1mp21&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=DESENVOLVEDOR%20WEB%20%7C%20FRONT-END&descAlignY=58&descSize=18" />
 
-### Desenvolvedor Web · Front-end
-
-Construindo interfaces responsivas e experiências web úteis, com atenção à clareza, usabilidade e evolução contínua.
-
-[Projetos](#projetos-em-destaque) · [Tecnologias](#tecnologias) · [Objetivos](#objetivos-profissionais) · [Contato](#contato)
+[![GitHub followers](https://img.shields.io/github/followers/s1mp21?style=for-the-badge&logo=github&color=1F6FEB&labelColor=0D1117)](https://github.com/s1mp21)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Ver%20projetos-1F6FEB?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117)](https://github.com/s1mp21?tab=repositories)
+[![Profile views](https://komarev.com/ghpvc/?username=s1mp21&style=for-the-badge&color=1F6FEB&label=VISITAS)](https://github.com/s1mp21)
 
 </div>
 
----
+## 👋 Sobre mim
 
-## Sobre mim
+Desenvolvedor web em início de carreira, construindo interfaces responsivas e experiências práticas para a web.
 
-Sou desenvolvedor web em início de carreira e aprendo construindo projetos práticos. Tenho trabalhado em interfaces para apresentar produtos e conteúdo, organizar navegação e tornar tarefas mais simples para as pessoas. Busco uma oportunidade para colaborar com uma equipe, receber feedback e contribuir para produtos reais.
+- 🎯 Foco em **desenvolvimento front-end**
+- 🧩 Interesse em código organizado, usabilidade e soluções reais
+- 📚 Aprendizado contínuo por meio de projetos
+- 🚀 Buscando oportunidades de estágio ou desenvolvedor júnior
 
-## Tecnologias
+## 🛠️ Tecnologias
 
-**Desenvolvimento web:** HTML · CSS · JavaScript · Tailwind CSS · JSON  
-**Ferramentas:** Git · GitHub
+<div align="center">
 
-## Projetos em destaque
+### Core
+
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
+
+### Frameworks & ferramentas
+
+<img src="https://skillicons.dev/icons?i=tailwind,git,github,vscode&theme=dark" />
+
+</div>
+
+## 🚀 Projetos em destaque
+
+<table>
+<tr>
+<td width="50%">
 
 ### 🌿 [Hortifruti D'Roça](https://github.com/s1mp21/hortifruiti)
 
-Catálogo de produtos com filtros, carrinho salvo no navegador e pedidos encaminhados pelo WhatsApp. Os dados dos produtos ficam organizados em um arquivo JSON separado.
+Catálogo de produtos com filtros, carrinho salvo no navegador e pedidos enviados pelo WhatsApp.
 
-`HTML` `CSS` `JavaScript` `Tailwind CSS` `JSON`
+`HTML` `CSS` `JavaScript` `Tailwind` `JSON`
+
+[Ver projeto](https://github.com/s1mp21/hortifruiti)
+
+</td>
+<td width="50%">
 
 ### 📻 [Radio](https://github.com/s1mp21/radio)
 
-Projeto web com foco em conteúdo de áudio e experiência de navegação.
+Projeto web voltado para conteúdo de áudio e experiência de navegação.
+
+`HTML` `CSS` `JavaScript`
+
+[Ver projeto](https://github.com/s1mp21/radio)
+
+</td>
+</tr>
+<tr>
+<td>
 
 ### 📚 [Cursos](https://github.com/s1mp21/s1mp21.cursos.io)
 
 Projeto web para apresentar e organizar conteúdo educacional.
 
-### ✨ [Portfólio web](https://github.com/s1mp21/s1mp21.portofolio2.io)
+`HTML` `CSS` `JavaScript`
 
-Página de apresentação de serviços digitais, com seções sobre serviços e processo de trabalho.
+[Ver projeto](https://github.com/s1mp21/s1mp21.cursos.io)
+
+</td>
+<td>
+
+### ✨ [Portfólio](https://github.com/s1mp21/s1mp21.portofolio2.io)
+
+Página profissional para apresentar serviços, processos e formas de contato.
+
+`HTML` `CSS` `JavaScript`
+
+[Ver projeto](https://github.com/s1mp21/s1mp21.portofolio2.io)
+
+</td>
+</tr>
+<tr>
+<td colspan="2">
 
 ### 🌱 [D-Rocas](https://github.com/s1mp21/D-Rocas.io.)
 
 Projeto web de apresentação e publicação de conteúdo.
 
-## Outros projetos
+`HTML` `CSS` `JavaScript`
 
-Também desenvolvo projetos pessoais e trabalhos em andamento. Alguns repositórios são privados enquanto estão em desenvolvimento.
+[Ver projeto](https://github.com/s1mp21/D-Rocas.io.)
 
-## Objetivos profissionais
+</td>
+</tr>
+</table>
 
-Quero aprofundar minha experiência em desenvolvimento front-end, colaborar com uma equipe e participar da construção de projetos reais. Estou em busca de uma oportunidade de estágio ou desenvolvedor júnior, com espaço para contribuir e evoluir por meio de feedback.
-
-## Contato
-
-- [GitHub · s1mp21](https://github.com/s1mp21)
-- [Ver todos os repositórios públicos](https://github.com/s1mp21?tab=repositories)
+## 📊 GitHub
 
 <div align="center">
 
-**Aberto a oportunidades júnior, estágios e colaborações.**
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=s1mp21&show_icons=true&theme=transparent&hide_border=true&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=s1mp21&layout=compact&langs_count=8&theme=transparent&hide_border=true&title_color=58A6FF&text_color=C9D1D9" />
+
+</div>
+
+## 🎯 Objetivo profissional
+
+Busco uma oportunidade em que eu possa colaborar com uma equipe, construir produtos reais e evoluir com feedback técnico.
+
+## 📫 Contato
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-s1mp21-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/s1mp21)
+[![Repositórios](https://img.shields.io/badge/Repositórios-Ver%20todos-1F6FEB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/s1mp21?tab=repositories)
+
+**Aberto a estágio, vagas júnior e colaborações.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:0D1117,100:1F6FEB" />
 
 </div>
