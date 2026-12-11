@@ -2,64 +2,51 @@
 
 # s1mp
 
-**DESENVOLVIMENTO WEB · PORTFÓLIO**
+**DESENVOLVEDOR WEB · FRONT-END**
 
-Interfaces web, interação no navegador e projetos publicados.
+Projetos práticos. Interfaces funcionais. Código aberto.
+
+[Projetos](#projetos) · [Atividade](#atividade) · [Contato](#contato)
 
 </div>
 
 ---
 
-## Introdução
+## Perfil
 
-Sou desenvolvedor em início de carreira, com foco em desenvolvimento web. Minha prática é orientada a projetos: implemento páginas e funcionalidades interativas e publico o código para que meu processo e minhas decisões possam ser avaliados.
+Desenvolvedor em início de carreira, construindo experiência com projetos web publicados. Gosto de resolver problemas concretos na interface: organizar um catálogo, simplificar um pedido ou criar uma experiência de áudio que funcione direto no navegador.
 
-## Sobre
+**Stack aplicada:** `HTML` `CSS` `JavaScript` `Tailwind CSS` `JSON`  
+**Ferramentas:** `Git` `GitHub`
 
-Estou construindo minha experiência por meio de projetos próprios no GitHub. Entre os trabalhos públicos estão um catálogo de produtos com carrinho e encaminhamento de pedidos, e uma interface de rádio online com reprodução de áudio e consulta de informações da transmissão. Busco evoluir com feedback, bons fundamentos e colaboração em equipe.
+## Projetos
 
-## Competências técnicas
+### [01 — Catálogo Hortifruti D'Roça](https://github.com/s1mp21/hortifruiti)
 
-**Tecnologias utilizadas em projetos públicos**
+Catálogo de produtos com carrinho salvo no navegador e fluxo de pedidos pelo WhatsApp. Os dados do catálogo ficam separados em JSON.
 
-HTML, CSS, JavaScript, JSON e Tailwind CSS.
+`HTML` `CSS` `JavaScript` `Tailwind CSS` `JSON`
 
-**Ferramentas de desenvolvimento**
+### [02 — Web Rádio Boas Novas](https://github.com/s1mp21/radio)
 
-Git e GitHub.
+Player de rádio online com transmissão de áudio e consulta à API da estação para exibir a faixa atual.
 
-**Tecnologias em estudo**
+`HTML` `CSS` `JavaScript` `API HTTP`
 
-Nenhuma tecnologia específica no momento.
+### [03 — Portfólio web](https://github.com/s1mp21/s1mp21.github.io)
 
-## Projetos em destaque
+Site pessoal com seções de apresentação, projetos e contato, além de navegação interativa.
 
-### [Hortifruti D'Roça](https://github.com/s1mp21/hortifruiti)
+`HTML` `CSS` `JavaScript`
 
-Catálogo web de produtos com dados separados em JSON. A interface inclui seleção de produtos, carrinho persistido no navegador e acesso ao fluxo de pedidos pelo WhatsApp.
+## Foco
 
-**Tecnologias:** HTML, CSS, JavaScript, Tailwind CSS e JSON.
+Evoluir em desenvolvimento front-end construindo interfaces claras, interativas e úteis. Busco uma oportunidade de estágio ou júnior para colaborar em equipe, contribuir com projetos reais e crescer com feedback e revisão de código.
 
-### [Web Rádio Boas Novas](https://github.com/s1mp21/radio)
+## Atividade
 
-Interface de rádio online com player de áudio para transmissão ao vivo e consulta à API da estação para exibir informações da faixa atual.
-
-**Tecnologias:** HTML, CSS, JavaScript, elemento de áudio do navegador e API HTTP.
-
-## Atividade de desenvolvimento
-
-Meu trabalho público está concentrado em projetos web e suas implementações. O perfil do GitHub reúne os repositórios e o histórico de atividade, sem métricas externas ou números não verificados.
-
-[Ver perfil e atividade no GitHub](https://github.com/s1mp21)
-
-## Foco atual
-
-Aprofundar a prática de desenvolvimento front-end, especialmente na criação de interfaces web interativas e na implementação de funcionalidades úteis no navegador. No momento, não estou estudando uma tecnologia específica.
-
-## Objetivos profissionais
-
-Busco uma oportunidade de estágio ou desenvolvedor júnior para contribuir com projetos reais, colaborar com uma equipe e aprender por meio de feedback e revisão de código. Tenho interesse em transformar requisitos em soluções claras, funcionais e fáceis de usar.
+Acompanhe meus repositórios e contribuições públicas no [perfil do GitHub](https://github.com/s1mp21).
 
 ## Contato
 
-Para conhecer meus projetos ou entrar em contato, acesse meu [perfil no GitHub](https://github.com/s1mp21).
+[GitHub · s1mp21](https://github.com/s1mp21)
