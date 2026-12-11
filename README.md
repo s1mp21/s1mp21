@@ -1,24 +1,24 @@
 <div align="center">
 
-# s1mp
+# s1mp21
 
-**DESENVOLVEDOR WEB · FRONT-END**
+### Desenvolvedor Web · Front-end
 
-Interfaces web e funcionalidades construídas na prática.
+Construindo interfaces responsivas e experiências web úteis, com atenção à clareza, usabilidade e evolução contínua.
 
-[Projetos](#projetos-em-destaque) · [Stack](#stack) · [Atividade](#atividade) · [Contato](#contato)
+[Projetos](#projetos-em-destaque) · [Tecnologias](#tecnologias) · [Objetivos](#objetivos-profissionais) · [Contato](#contato)
 
 </div>
 
 ---
 
-## Sobre
+## Sobre mim
 
-Sou desenvolvedor em início de carreira e aprendo construindo. Nos meus projetos, trabalho em interfaces que resolvem tarefas reais: encontrar produtos, montar um carrinho, enviar um pedido e navegar por conteúdo com clareza. Busco transformar essa prática em experiência de equipe e contribuir em produtos usados por pessoas.
+Sou desenvolvedor web em início de carreira e aprendo construindo projetos práticos. Tenho trabalhado em interfaces para apresentar produtos e conteúdo, organizar navegação e tornar tarefas mais simples para as pessoas. Busco uma oportunidade para colaborar com uma equipe, receber feedback e contribuir para produtos reais.
 
-## Stack
+## Tecnologias
 
-**Tecnologias:** HTML · CSS · JavaScript · Tailwind CSS · JSON  
+**Desenvolvimento web:** HTML · CSS · JavaScript · Tailwind CSS · JSON  
 **Ferramentas:** Git · GitHub
 
 ## Projetos em destaque
@@ -29,26 +29,37 @@ Catálogo de produtos com filtros, carrinho salvo no navegador e pedidos encamin
 
 `HTML` `CSS` `JavaScript` `Tailwind CSS` `JSON`
 
-### 🧑‍💻 [Portfólio web interativo](https://github.com/s1mp21/s1mp21.github.io)
+### 📻 [Radio](https://github.com/s1mp21/radio)
 
-Site com áreas de apresentação, habilidades, projetos e contato. A navegação e os blocos de conteúdo têm interações implementadas em JavaScript.
+Projeto web com foco em conteúdo de áudio e experiência de navegação.
 
-`HTML` `CSS` `JavaScript`
+### 📚 [Cursos](https://github.com/s1mp21/s1mp21.cursos.io)
 
-### ✨ [Landing page para negócios](https://github.com/s1mp21/s1mp21.portofolio2.io)
+Projeto web para apresentar e organizar conteúdo educacional.
 
-Página de apresentação de serviços digitais, com seções sobre serviços e processo de trabalho, além de chamadas para contato.
+### ✨ [Portfólio web](https://github.com/s1mp21/s1mp21.portofolio2.io)
 
-`HTML` `CSS` `JavaScript`
+Página de apresentação de serviços digitais, com seções sobre serviços e processo de trabalho.
 
-## Foco profissional
+### 🌱 [D-Rocas](https://github.com/s1mp21/D-Rocas.io.)
+
+Projeto web de apresentação e publicação de conteúdo.
+
+## Outros projetos
+
+Também desenvolvo projetos pessoais e trabalhos em andamento. Alguns repositórios são privados enquanto estão em desenvolvimento.
+
+## Objetivos profissionais
 
 Quero aprofundar minha experiência em desenvolvimento front-end, colaborar com uma equipe e participar da construção de projetos reais. Estou em busca de uma oportunidade de estágio ou desenvolvedor júnior, com espaço para contribuir e evoluir por meio de feedback.
 
-## Atividade
-
-Meus repositórios e contribuições públicas podem ser conferidos no [perfil do GitHub](https://github.com/s1mp21).
-
 ## Contato
 
-[GitHub · s1mp21](https://github.com/s1mp21)
+- [GitHub · s1mp21](https://github.com/s1mp21)
+- [Ver todos os repositórios públicos](https://github.com/s1mp21?tab=repositories)
+
+<div align="center">
+
+**Aberto a oportunidades júnior, estágios e colaborações.**
+
+</div>
