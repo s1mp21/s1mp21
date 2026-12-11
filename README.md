@@ -4,48 +4,50 @@
 
 **DESENVOLVEDOR WEB · FRONT-END**
 
-Projetos práticos. Interfaces funcionais. Código aberto.
+Interfaces web e funcionalidades construídas na prática.
 
-[Projetos](#projetos) · [Atividade](#atividade) · [Contato](#contato)
+[Projetos](#projetos-em-destaque) · [Stack](#stack) · [Atividade](#atividade) · [Contato](#contato)
 
 </div>
 
 ---
 
-## Perfil
+## Sobre
 
-Desenvolvedor em início de carreira, construindo experiência com projetos web publicados. Gosto de resolver problemas concretos na interface: organizar um catálogo, simplificar um pedido ou criar uma experiência de áudio que funcione direto no navegador.
+Sou desenvolvedor em início de carreira e aprendo construindo. Nos meus projetos, trabalho em interfaces que resolvem tarefas reais: encontrar produtos, montar um carrinho, enviar um pedido e navegar por conteúdo com clareza. Busco transformar essa prática em experiência de equipe e contribuir em produtos usados por pessoas.
 
-**Stack aplicada:** `HTML` `CSS` `JavaScript` `Tailwind CSS` `JSON`  
-**Ferramentas:** `Git` `GitHub`
+## Stack
 
-## Projetos
+**Tecnologias:** HTML · CSS · JavaScript · Tailwind CSS · JSON  
+**Ferramentas:** Git · GitHub
 
-### [01 — Catálogo Hortifruti D'Roça](https://github.com/s1mp21/hortifruiti)
+## Projetos em destaque
 
-Catálogo de produtos com carrinho salvo no navegador e fluxo de pedidos pelo WhatsApp. Os dados do catálogo ficam separados em JSON.
+### 🌿 [Hortifruti D'Roça](https://github.com/s1mp21/hortifruiti)
+
+Catálogo de produtos com filtros, carrinho salvo no navegador e pedidos encaminhados pelo WhatsApp. Os dados dos produtos ficam organizados em um arquivo JSON separado.
 
 `HTML` `CSS` `JavaScript` `Tailwind CSS` `JSON`
 
-### [02 — Web Rádio Boas Novas](https://github.com/s1mp21/radio)
+### 🧑‍💻 [Portfólio web interativo](https://github.com/s1mp21/s1mp21.github.io)
 
-Player de rádio online com transmissão de áudio e consulta à API da estação para exibir a faixa atual.
-
-`HTML` `CSS` `JavaScript` `API HTTP`
-
-### [03 — Portfólio web](https://github.com/s1mp21/s1mp21.github.io)
-
-Site pessoal com seções de apresentação, projetos e contato, além de navegação interativa.
+Site com áreas de apresentação, habilidades, projetos e contato. A navegação e os blocos de conteúdo têm interações implementadas em JavaScript.
 
 `HTML` `CSS` `JavaScript`
 
-## Foco
+### ✨ [Landing page para negócios](https://github.com/s1mp21/s1mp21.portofolio2.io)
 
-Evoluir em desenvolvimento front-end construindo interfaces claras, interativas e úteis. Busco uma oportunidade de estágio ou júnior para colaborar em equipe, contribuir com projetos reais e crescer com feedback e revisão de código.
+Página de apresentação de serviços digitais, com seções sobre serviços e processo de trabalho, além de chamadas para contato.
+
+`HTML` `CSS` `JavaScript`
+
+## Foco profissional
+
+Quero aprofundar minha experiência em desenvolvimento front-end, colaborar com uma equipe e participar da construção de projetos reais. Estou em busca de uma oportunidade de estágio ou desenvolvedor júnior, com espaço para contribuir e evoluir por meio de feedback.
 
 ## Atividade
 
-Acompanhe meus repositórios e contribuições públicas no [perfil do GitHub](https://github.com/s1mp21).
+Meus repositórios e contribuições públicas podem ser conferidos no [perfil do GitHub](https://github.com/s1mp21).
 
 ## Contato
 
