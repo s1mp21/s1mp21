@@ -1,107 +1,65 @@
-<!-- Professional profile README -->
-
 <div align="center">
 
-# s1mp21
+# s1mp
 
-### Web Developer | Problem Solver | Continuous Learner
+**DESENVOLVIMENTO WEB · PORTFÓLIO**
 
-[![GitHub followers](https://img.shields.io/github/followers/s1mp21?style=for-the-badge&logo=github&color=58A6FF&labelColor=0D1117)](https://github.com/s1mp21)
-[![Profile views](https://komarev.com/ghpvc/?username=s1mp21&style=for-the-badge&color=58A6FF&label=PROFILE+VIEWS)](https://github.com/s1mp21)
-
-I build responsive and useful web experiences, with a strong focus on clean code, usability, and continuous improvement.
+Interfaces web, interação no navegador e projetos publicados.
 
 </div>
 
-## About Me
+---
 
-- `Web development` with practical, real-world project experience
-- `Responsive interfaces` designed for desktop and mobile devices
-- `Problem solving` through implementation, testing, and iteration
-- `Version control` and collaboration using Git and GitHub
-- `Next goal`: strengthen modern JavaScript, React, and backend development
+## Introdução
 
-## Technology Stack
+Sou desenvolvedor em início de carreira, com foco em desenvolvimento web. Minha prática é orientada a projetos: implemento páginas e funcionalidades interativas e publico o código para que meu processo e minhas decisões possam ser avaliados.
 
-### Core
+## Sobre
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
-</p>
+Estou construindo minha experiência por meio de projetos próprios no GitHub. Entre os trabalhos públicos estão um catálogo de produtos com carrinho e encaminhamento de pedidos, e uma interface de rádio online com reprodução de áudio e consulta de informações da transmissão. Busco evoluir com feedback, bons fundamentos e colaboração em equipe.
 
-### Tools & Workflow
+## Competências técnicas
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
-</p>
+**Tecnologias utilizadas em projetos públicos**
 
-### Currently Learning
+HTML, CSS, JavaScript, JSON e Tailwind CSS.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,typescript,nodejs,python,mysql,docker&theme=dark" />
-</p>
+**Ferramentas de desenvolvimento**
 
-> The technologies above represent the stack I am actively developing, so my public projects and technical growth stay clearly connected.
+Git e GitHub.
 
-## Featured Projects
+**Tecnologias em estudo**
 
-<table>
-  <tr>
-    <th align="left">Project</th>
-    <th align="left">Overview</th>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/s1mp21/hortifruiti"><strong>Hortifruiti</strong></a></td>
-    <td>Responsive grocery and fresh-produce web experience.</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/s1mp21/radio"><strong>Radio</strong></a></td>
-    <td>Web interface focused on audio content and user experience.</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/s1mp21/s1mp21.cursos.io"><strong>Courses</strong></a></td>
-    <td>Educational platform interface for organizing and presenting courses.</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/s1mp21/s1mp21.portofolio2.io"><strong>Portfolio</strong></a></td>
-    <td>Personal project portfolio designed to present work professionally.</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/s1mp21/D-Rocas.io."><strong>D-Rocas</strong></a></td>
-    <td>Web project built around publishing, presentation, and navigation.</td>
-  </tr>
-</table>
+Nenhuma tecnologia específica no momento.
 
-## Private & In-Progress Work
+## Projetos em destaque
 
-My private work includes the **Zyzrn.io** project and other projects under active development. Private repositories are used to protect unfinished work, sensitive configuration, and ongoing collaboration while maintaining a reliable public portfolio.
+### [Hortifruti D'Roça](https://github.com/s1mp21/hortifruiti)
 
-## GitHub Analytics
+Catálogo web de produtos com dados separados em JSON. A interface inclui seleção de produtos, carrinho persistido no navegador e acesso ao fluxo de pedidos pelo WhatsApp.
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=s1mp21&show_icons=true&include_all_commits=true&count_private=true&theme=transparent&hide_border=true&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=s1mp21&layout=compact&langs_count=8&theme=transparent&hide_border=true&title_color=58A6FF&text_color=C9D1D9" />
-</p>
+**Tecnologias:** HTML, CSS, JavaScript, Tailwind CSS e JSON.
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=s1mp21&theme=transparent&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" />
-</p>
+### [Web Rádio Boas Novas](https://github.com/s1mp21/radio)
 
-## Professional Goals
+Interface de rádio online com player de áudio para transmissão ao vivo e consulta à API da estação para exibir informações da faixa atual.
 
-- Build complete applications with clear, maintainable architecture
-- Publish consistent, production-quality projects
-- Contribute to open-source repositories
-- Deepen my knowledge of frontend, backend, databases, testing, and deployment
-- Grow toward internships and junior software developer opportunities
+**Tecnologias:** HTML, CSS, JavaScript, elemento de áudio do navegador e API HTTP.
 
-## Contact
+## Atividade de desenvolvimento
 
-- [Explore my repositories](https://github.com/s1mp21?tab=repositories)
-- [Open an issue to discuss collaboration](https://github.com/s1mp21/s1mp21/issues)
+Meu trabalho público está concentrado em projetos web e suas implementações. O perfil do GitHub reúne os repositórios e o histórico de atividade, sem métricas externas ou números não verificados.
 
-<div align="center">
+[Ver perfil e atividade no GitHub](https://github.com/s1mp21)
 
-**Open to internships, junior roles, and meaningful collaboration.**
+## Foco atual
 
-</div>
+Aprofundar a prática de desenvolvimento front-end, especialmente na criação de interfaces web interativas e na implementação de funcionalidades úteis no navegador. No momento, não estou estudando uma tecnologia específica.
+
+## Objetivos profissionais
+
+Busco uma oportunidade de estágio ou desenvolvedor júnior para contribuir com projetos reais, colaborar com uma equipe e aprender por meio de feedback e revisão de código. Tenho interesse em transformar requisitos em soluções claras, funcionais e fáceis de usar.
+
+## Contato
+
+Para conhecer meus projetos ou entrar em contato, acesse meu [perfil no GitHub](https://github.com/s1mp21).
